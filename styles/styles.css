@@ -64,13 +64,6 @@ a :hover {
         /* margin: 100px; */
     }
 
-.home-left {
-    padding: 5px;
-    margin: 5px;
-
-
-    /* border: solid 2px red; */
-}
 
 .home-middle {
     flex-grow: 1;
@@ -94,8 +87,10 @@ a :hover {
 .home-right {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: start;
     gap: 15px;
+
+    /* width: 180px; */
 
     padding: 10px;
     /* margin: 5px; */
@@ -104,11 +99,13 @@ a :hover {
     /* border: solid 2px blue; */
 }
 
+
+
     .mainHR {
         border-top: 1px solid darkgrey;
     }
 
-    header {
+    .nav-box {
         display: flex;
         flex-direction: column;
         padding: 10px;
@@ -131,6 +128,22 @@ a :hover {
             gap: 10px;
             padding: 5px;
         }
+
+        nav li {
+            height: auto;
+            width: auto;
+        }
+
+        .link-badges {
+            gap: 0;
+
+        }
+
+        .link-badges li {
+            height: 15px;
+            width: 86px;
+        }
+
 
     section {
         display: flex;
@@ -168,3 +181,31 @@ a :hover {
         .footer-left {
             padding: 5px;
         }
+
+.home-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 15px;
+
+    width: 180px;
+    padding: 10px;
+
+}
+
+    .home-left h2 {
+        margin-bottom: 10px;
+    }
+
+    .buttons, .badges, .resources {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+
+        background-color: black;
+        border: solid 2px var(--border);
+    }
+
+    .gap-10px {
+        height: 10px;
+    }

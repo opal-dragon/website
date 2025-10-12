@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="styles/styles.css">
     <script src="https://kit.fontawesome.com/29d5866cff.js" crossorigin="anonymous"></script>
+    <script src="scripts/home.js"></script>
 </head>
 <body class="home-page">
     <div class="main-top">
@@ -15,39 +16,50 @@
 
     <div class="main-bottom">
     <div class="home-left">
-        <div class="gap"></div>
+
+        <div class="buttons">
+            <h2>badges:</h2>
+            <img src="img/she-they.png" alt="pronouns: she/they" width="86" height="15">
+            <img src="img/bi-pan.png" alt="sexuality: bi/pan" width="86" height="15">
+            <div class="gap-10px"> </div>
+            <img src="img/minecraft.png" alt="game: minecraft" width="86" height="15">
+            <div class="gap-10px"> </div>
+            <img src="img/queer.png" alt="Text that says, 'You're Telling Me A Queer Coded This' on a rainbow background">
+            <div class="gap-10px"> </div>
+            <a href="https://lovesick.cafe/grrrl" target="_blank"><img src="img/girl.png" alt="A Girl Coded This!"></a>
+            
+            
+        </div>
+
+        <div class="badges">
+            <h2>buttons:</h2>
+            <div class="gap-10px"> </div>
+            <h3>friends:</h3>
+            <p>hero site here</p>
+            <div class="gap-10px"> </div>
+            <h3>Favs:</h3>
+            <a href="https://dimden.dev/" target="_blank"><img src="https://dimden.dev/services/images/88x31.gif"></a>
+        </div>
+
+        <div class="resources">
+            <h2>resources:</h2>
+            <a href="https://www1.flightrising.com/forums/cc/3078623" target="_blank"><img src="img/button.png" alt="free buttons link"  width="86" height="15"></a>
+        </div>
+    
         
     </div>
 
     <div class="home-middle">
 
          <div class="recent-vid">
-            <h1>Recent Video</h1>
-                <iframe src="https://www.youtube.com/embed/videoseries?list=PLjME0wknqrZhtgz0i4dllH2KCt-fK2k5C" width="420" height="236"></iframe>
+            <h1>recent video</h1>
+                 <iframe id="latestVideoEmbed" vnum='0' cid="UCAPu2mbVzpUoKUkkqUx3wZA" width="420" height="236"></iframe>
         </div>
-  
         
     </div>
 
     <div class="home-right">
-        <header>
 
-            <h2>pages:</h2>
-            <nav>
-                <ul>
-                    <a href=""><li>home</li></a>
-                    <a href="/blog/"><li>blog</li></a>
-                    <a href="/about/"><li>about</li></a>
-                    <a href="/links/"><li>links</li></a>
-                    <a href="https://www.youtube.com/@opaldragon" target="_blank"><li>youtube</li></a>
-                    <a href="https://www.twitch.tv/opaldragon_"><li>twitch</li></a>
-                    <a href="https://github.com/opal-dragon"><li>github</li></a>
-                </ul>
-            </nav>
-        </header>
-
-        <!-- <hr class="mainHR"> -->
-        
         <section>
             <div class="live-notif">
                 <h2>currently:</h2>
@@ -57,14 +69,47 @@
 
         </section>
 
+
+        <section class="nav-box">
+
+            <h2>pages:</h2>
+            <nav>
+                <ul>
+                    <a href=""><li>home</li></a>
+                    <a href="/blog/"><li>blog</li></a>
+                    <a href="/about/"><li>about</li></a>
+                    <a href="/links/"><li>links</li></a>
+                </ul>
+                <ul class="link-badges">
+                    <a href="https://www.youtube.com/@opaldragon" target="_blank"><li>
+                        <img src="img/youtube.png" alt="youtube link" width="86" height="15">
+                    </li></a>
+                    <a href="https://www.twitch.tv/opaldragon_" target="_blank"><li>
+                            <img src="img/twitch.png" alt="twitch link" width="86" height="15">
+                    </li></a>
+                    <a href="https://github.com/opal-dragon" target="_blank"><li>
+                        <img src="img/github.png" alt="github link" width="86" height="15">
+                    </li></a>
+                    
+                </ul>
+                    
+
+            </nav>
+        </section>
+       
+
+        <!-- <hr class="mainHR"> -->
+        
+
         <!-- <hr class="mainHR"> -->
 
         <footer>
             <div class="footer-right">
-                <div class="footer-left">code by <a href="https://github.com/opal-dragon">opal</a></div>
+                <div class="footer-left">code by <a href="https://github.com/opal-dragon" target="_blank">opal</a></div>
             </div>
         </footer>
     </div>
     </div>
+
 </body>
 </html>
