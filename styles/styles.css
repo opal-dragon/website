@@ -1,3 +1,10 @@
+/* @ FONTS */
+@font-face {
+    font-family: 'departure-mono';
+    src: url(../fonts/DepartureMono-Regular.woff2);
+}
+
+
 :root {
     --border: #3d3d3d;
 
@@ -11,6 +18,10 @@
 
    text-decoration: none;
    list-style: none;
+
+    font-family: 'departure-mono', sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 body {
@@ -27,11 +38,48 @@ a {
     color: white;
 }
 
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+p {
+    font-size: 15px;
+}
+
 /* @ Animations */
 
 a :hover {
     color: hotpink;
 }
+
+li :hover, .resources a :hover{
+    filter: drop-shadow(2px 2px 2px rgba(255, 105, 180, 0.747)); 
+}
+
+/* @ indecators */
+
+footer a {
+    color: hotpink;
+    text-decoration: underline;
+}
+
+#current {
+    color: hotpink;
+}
+
+
 
 /* @ home page */
 
@@ -78,7 +126,14 @@ a :hover {
     border: solid 2px var(--border);
 }
 
-    .recent-vid {
+    
+    .recent-container {
+        display: flex;
+        gap: 20px;
+        padding: 10PX;
+    }
+
+    .recent-box {
         display: flex;
         flex-direction: column;
         
@@ -145,7 +200,7 @@ a :hover {
         }
 
 
-    section {
+    section, section.ads {
         display: flex;
         flex-direction: column;
         gap: 15px;
@@ -163,10 +218,32 @@ a :hover {
 
         .neon {
             margin: 5px;
-            font-size: 30px;
+            font-size: 35px;
         }
 
-        
+    .ads {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+
+        background-color: black;
+        border: solid 2px var(--border);
+    }
+
+    .currently {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+
+        background-color: black;
+        border: solid 2px var(--border);
+    }
+
+    .currently li {
+        padding: 5px;
+    }
     
 
     footer {
@@ -188,7 +265,7 @@ a :hover {
     justify-content: start;
     gap: 15px;
 
-    width: 180px;
+    width: 200px;
     padding: 10px;
 
 }
@@ -209,3 +286,4 @@ a :hover {
     .gap-10px {
         height: 10px;
     }
+
