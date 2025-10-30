@@ -287,3 +287,8 @@ footer a {
         height: 10px;
     }
 
+
+.collum {
+    display: flex;
+}
+
